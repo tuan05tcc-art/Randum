@@ -1,0 +1,602 @@
+{
+  "darkMode": false,
+  "soundEnabled": true,
+  "activeWheelId": "mx62d7wncrt4v",
+  "wheels": [
+    {
+      "id": "mx62d7wncrt4v",
+      "name": "12.6",
+      "palette": "vibrant",
+      "duration": 6,
+      "allowStop": true,
+      "eliminationMode": false,
+      "suspenseMode": "none",
+      "showPercent": false,
+      "items": [
+        {
+          "id": "mx636cy2ymoms14",
+          "text": "Phạm Thị Ly\tNa",
+          "weight": 1,
+          "color": "#3B82F6",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2oatra5",
+          "text": "Nguyễn Thị Tiền\tGiang",
+          "weight": 1,
+          "color": "#3B82F6",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2gvaan29",
+          "text": "Ung Nho Bảo\tTrân",
+          "weight": 1,
+          "color": "#F59E0B",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2gs9vo16",
+          "text": "Đỗ Chí\tNghĩa",
+          "weight": 1,
+          "color": "#8B5CF6",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2z4phw11",
+          "text": "Huỳnh Thị Kim\tMinh",
+          "weight": 1,
+          "color": "#F59E0B",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2rkwz519",
+          "text": "Lê Minh\tNhật",
+          "weight": 1,
+          "color": "#F97316",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2ccmfu21",
+          "text": "Phan Thị Uyễn\tNho",
+          "weight": 1,
+          "color": "#10B981",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2cg4xv28",
+          "text": "Nguyễn Thùy\tTrang",
+          "weight": 1,
+          "color": "#F97316",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy22axhx15",
+          "text": "Đặng Đức\tNam",
+          "weight": 1,
+          "color": "#6366F1",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2bsbqw10",
+          "text": "Hồ Vũ Khánh\tLy",
+          "weight": 1,
+          "color": "#F97316",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2gkhtb24",
+          "text": "Trần Lê\tSơn",
+          "weight": 1,
+          "color": "#6366F1",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy283poi23",
+          "text": "Phan Trần Anh\tQuân",
+          "weight": 1,
+          "color": "#3B82F6",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy25l0cj22",
+          "text": "Võ Thị Hà\tNy",
+          "weight": 1,
+          "color": "#06B6D4",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2zca6h3",
+          "text": "Phạm Huỳnh\tDuy",
+          "weight": 1,
+          "color": "#10B981",
+          "hidden": true
+        },
+        {
+          "id": "mx636cy2ync7n6",
+          "text": "Trần Văn\tHoà",
+          "weight": 1,
+          "color": "#6366F1",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2nqqqz2",
+          "text": "Bùi Quốc\tDũng",
+          "weight": 1,
+          "color": "#F59E0B",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy26e4029",
+          "text": "Huỳnh Nguyễn Văn\tKỳ",
+          "weight": 1,
+          "color": "#EF4444",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2kuuko27",
+          "text": "Nguyễn Thị Thanh\tThảo",
+          "weight": 1,
+          "color": "#EF4444",
+          "hidden": true
+        },
+        {
+          "id": "mx636cy2g89sk0",
+          "text": "Phan Thảo Phương\tAnh",
+          "weight": 1,
+          "color": "#EF4444",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2e9vyi4",
+          "text": "Trần Thị Tường\tDuyên",
+          "weight": 1,
+          "color": "#06B6D4",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2grw3x32",
+          "text": "Lê Thị Tường\tVy",
+          "weight": 1,
+          "color": "#3B82F6",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2d0hes7",
+          "text": "Đoàn Văn\tHùng",
+          "weight": 1,
+          "color": "#8B5CF6",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2eubgu31",
+          "text": "Võ Thị Cẩm\tTú",
+          "weight": 1,
+          "color": "#06B6D4",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2hs27912",
+          "text": "Huỳnh Nguyễn Thảo\tMy",
+          "weight": 1,
+          "color": "#10B981",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy22073g30",
+          "text": "Trương Thị Thùy\tTrinh",
+          "weight": 1,
+          "color": "#10B981",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2st37m17",
+          "text": "Võ Đoàn Hồng\tNgọc",
+          "weight": 1,
+          "color": "#EC4899",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy29lfap26",
+          "text": "Trần Ngọc\tThái",
+          "weight": 1,
+          "color": "#EC4899",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy23abvs18",
+          "text": "Trần Thái\tNguyên",
+          "weight": 1,
+          "color": "#EF4444",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2bqv3920",
+          "text": "Nguyễn Kim Uyển\tNhi",
+          "weight": 1,
+          "color": "#F59E0B",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2n72xs33",
+          "text": "Võ Thị Thu\tYến",
+          "weight": 1,
+          "color": "#6366F1",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2oomvj25",
+          "text": "Nguyễn Ngọc Minh\tThái",
+          "weight": 1,
+          "color": "#8B5CF6",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2othi81",
+          "text": "Phan Thanh\tBằng",
+          "weight": 1,
+          "color": "#F97316",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy2fhjkz8",
+          "text": "Phạm Quốc\tKhánh",
+          "weight": 1,
+          "color": "#EC4899",
+          "hidden": false
+        },
+        {
+          "id": "mx636cy28xzay13",
+          "text": "Huỳnh Ly\tNa",
+          "weight": 1,
+          "color": "#06B6D4",
+          "hidden": false
+        }
+      ],
+      "history": [
+        {
+          "id": "mx636wt5gtf79",
+          "text": "Phạm Huỳnh\tDuy",
+          "color": "#10B981",
+          "time": "19:13:05"
+        },
+        {
+          "id": "mx636kc5ve9i3",
+          "text": "Nguyễn Thị Thanh\tThảo",
+          "color": "#EF4444",
+          "time": "19:12:49"
+        }
+      ]
+    },
+    {
+      "id": "mx62b2covjxob",
+      "name": "12.2",
+      "palette": "vibrant",
+      "duration": 6,
+      "allowStop": true,
+      "eliminationMode": false,
+      "suspenseMode": "none",
+      "showPercent": false,
+      "items": [
+        {
+          "id": "mx62bveovzf810",
+          "text": "Lê Thanh\tAn",
+          "weight": 1,
+          "color": "#EF4444",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveobc2xm1",
+          "text": "Phạm Gia\tBảo",
+          "weight": 1,
+          "color": "#F97316",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveoakwhh2",
+          "text": "Trần Gia\tBảo",
+          "weight": 1,
+          "color": "#F59E0B",
+          "hidden": true
+        },
+        {
+          "id": "mx62bveolbfdf3",
+          "text": "Trần Thị Diễm\tBảo",
+          "weight": 1,
+          "color": "#10B981",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveow3tmn4",
+          "text": "Nguyễn Thị Huyền\tDiệu",
+          "weight": 1,
+          "color": "#06B6D4",
+          "hidden": true
+        },
+        {
+          "id": "mx62bveonv68r5",
+          "text": "Nguyễn Thị Mỹ\tDiệu",
+          "weight": 1,
+          "color": "#3B82F6",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveo3sbn46",
+          "text": "Trần Huyền\tDiệu",
+          "weight": 1,
+          "color": "#6366F1",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveoza9qm7",
+          "text": "Bùi Hoàng\tDuy",
+          "weight": 1,
+          "color": "#8B5CF6",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveoj2vsy8",
+          "text": "Võ Đình\tDuy",
+          "weight": 1,
+          "color": "#EC4899",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveof4i5l9",
+          "text": "Võ Quang\tDuy",
+          "weight": 1,
+          "color": "#EF4444",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveogk2x310",
+          "text": "Nguyễn Hoàng Ánh\tDương",
+          "weight": 1,
+          "color": "#F97316",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveoegb0g11",
+          "text": "Trương Trung\tĐại",
+          "weight": 1,
+          "color": "#F59E0B",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveozbffq12",
+          "text": "Châu Trần Trường\tGiang",
+          "weight": 1,
+          "color": "#10B981",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveo0enoj13",
+          "text": "Nguyễn Đức\tHải",
+          "weight": 1,
+          "color": "#06B6D4",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveokjcce14",
+          "text": "Châu Vũ Bảo\tHân",
+          "weight": 1,
+          "color": "#3B82F6",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveoot6na15",
+          "text": "Nguyễn Lương\tHuy",
+          "weight": 1,
+          "color": "#6366F1",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveosokuk16",
+          "text": "Võ Ngọc Tuấn\tHuy",
+          "weight": 1,
+          "color": "#8B5CF6",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveohy4wl17",
+          "text": "Lê Công\tKhanh",
+          "weight": 1,
+          "color": "#EC4899",
+          "hidden": true
+        },
+        {
+          "id": "mx62bveomxny218",
+          "text": "Phạm Thị Hoàng\tLinh",
+          "weight": 1,
+          "color": "#EF4444",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveop4kf319",
+          "text": "Nguyễn Thành\tLuân",
+          "weight": 1,
+          "color": "#F97316",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveoqbk9020",
+          "text": "Bùi Thị Thuỳ\tLưu",
+          "weight": 1,
+          "color": "#F59E0B",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveolt4vo21",
+          "text": "Võ Hoàng Ngọc\tNgân",
+          "weight": 1,
+          "color": "#10B981",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveo5vbu322",
+          "text": "Phan Văn\tNghĩa",
+          "weight": 1,
+          "color": "#06B6D4",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveo8mb4k23",
+          "text": "Nguyễn Thị\tNguyệt",
+          "weight": 1,
+          "color": "#3B82F6",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveo30jdj24",
+          "text": "Đinh Vũ Minh\tNhật",
+          "weight": 1,
+          "color": "#6366F1",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveopy46e25",
+          "text": "Đoàn Thị Thảo\tNhi",
+          "weight": 1,
+          "color": "#8B5CF6",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveo247sz26",
+          "text": "Huỳnh Đoàn Tấn\tPhát",
+          "weight": 1,
+          "color": "#EC4899",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveobzpji27",
+          "text": "Lê Viết Anh\tQuân",
+          "weight": 1,
+          "color": "#EF4444",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveo4ye4v28",
+          "text": "Huỳnh Quang\tQuy",
+          "weight": 1,
+          "color": "#F97316",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveogss3b29",
+          "text": "Lư Thị Thục\tQuyên",
+          "weight": 1,
+          "color": "#F59E0B",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveotr5tw30",
+          "text": "Nguyễn Hữu\tQuyến",
+          "weight": 1,
+          "color": "#10B981",
+          "hidden": true
+        },
+        {
+          "id": "mx62bveoug67n31",
+          "text": "Ngô Xuân\tThuận",
+          "weight": 1,
+          "color": "#06B6D4",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveo9nbwj32",
+          "text": "Đoàn Thị Anh\tThư",
+          "weight": 1,
+          "color": "#3B82F6",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveo6h51u33",
+          "text": "Phan Thị Minh\tThư",
+          "weight": 1,
+          "color": "#6366F1",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveonffys34",
+          "text": "Lê Thị Thuỷ\tTiên",
+          "weight": 1,
+          "color": "#8B5CF6",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveo9kb8c35",
+          "text": "Phạm Thu\tTrang",
+          "weight": 1,
+          "color": "#EC4899",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveojpp9j36",
+          "text": "Nguyễn Ngọc Bảo\tTrâm",
+          "weight": 1,
+          "color": "#EF4444",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveozllsn37",
+          "text": "Đoàn Thị Ngọc\tTú",
+          "weight": 1,
+          "color": "#F97316",
+          "hidden": false
+        },
+        {
+          "id": "mx62bveo7w27038",
+          "text": "Bùi Nhật\tTuệ",
+          "weight": 1,
+          "color": "#F59E0B",
+          "hidden": true
+        },
+        {
+          "id": "mx62bveoqppk439",
+          "text": "Nguyễn Thanh\tXuân",
+          "weight": 1,
+          "color": "#10B981",
+          "hidden": false
+        },
+        {
+          "id": "mx62chvl7tql2",
+          "text": "12.6",
+          "weight": 1,
+          "color": "#06B6D4",
+          "hidden": false
+        }
+      ],
+      "history": [
+        {
+          "id": "mx634mmq7z5b1",
+          "text": "Trần Gia\tBảo",
+          "color": "#F59E0B",
+          "time": "19:11:19"
+        },
+        {
+          "id": "mx634f8kqq1es",
+          "text": "Nguyễn Hữu\tQuyến",
+          "color": "#10B981",
+          "time": "19:11:09"
+        },
+        {
+          "id": "mx6340dhx0aow",
+          "text": "Nguyễn Thị Huyền\tDiệu",
+          "color": "#06B6D4",
+          "time": "19:10:50"
+        },
+        {
+          "id": "mx633sgba5adf",
+          "text": "Bùi Nhật\tTuệ",
+          "color": "#F59E0B",
+          "time": "19:10:39"
+        },
+        {
+          "id": "mx62c3kp1h6eo",
+          "text": "Lê Công\tKhanh",
+          "color": "#EC4899",
+          "time": "18:49:07"
+        }
+      ]
+    }
+  ]
+}
